@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Calendario Famiglia</title>
+  <link rel="manifest" href="/manifest.json">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="apple-touch-icon" href="https://cdn-icons-png.flaticon.com/512/3652/3652191.png">
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+      background: #f2f2f7;
+      margin: 0;
+      padding: 20px;
+      color: #1c1c1e;
+    }
+    .card {
+      background: #ffffff;
+      border-radius: 14px;
+      padding: 16px;
+      margin-bottom: 16px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    }
+    h1 {
+      font-size: 24px;
+      margin-top: 0;
+    }
+    input, button {
+      width: 100%;
+      padding: 12px;
+      margin-top: 8px;
+      border-radius: 10px;
+      border: 1px solid #d1d1d6;
+      font-size: 16px;
+      box-sizing: border-box;
+    }
+    button {
+      background: #007AFF;
+      color: #ffffff;
+      border: none;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    button.notif {
+      background: #34C759;
+      margin-bottom: 16px;
+    }
+    .evento {
+      border-left: 4px solid #007AFF;
+      padding-left: 12px;
+      margin-bottom: 12px;
+    }
+    .evento small {
+      color: #8e8e93;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>📅 Calendario Famiglia</h1>
+  <button id="btn-notifiche" class="notif">🔔 Attiva Notifiche su questo iPhone</button>
+
+  <div class="card">
+    <strong>Nuovo Appuntamento</strong>
+    <input type="text" id="titolo" placeholder="Es. Dentista Papà">
+    <input type="datetime-local" id="dataOra">
+    <button id="btn-salva">Aggiungi Appuntamento</button>
+  </div>
+
+  <div class="card">
+    <strong>Prossimi Appuntamenti</strong>
+    <div id="lista-eventi" style="margin-top: 12px;">Caricamento...</div>
+  </div>
+
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
