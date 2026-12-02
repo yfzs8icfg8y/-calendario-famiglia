@@ -12,7 +12,7 @@ const firebaseConfig = {
   measurementId: "G-WGP6JH46T5"
 };
 
-const PUBLIC_VAPID_KEY = "BMShvB1tHZy19qVJvRLyy3YWYWpsaf9eH4F3IhgdN7Gc4DYvChQrYdSzW08Gn0eLsrGB6W-RZ5ry9fpinlVP6pk";
+const PUBLIC_VAPID_KEY = "BJg2d2AdX9iyxmX-bDilG4vMkg1dYI9NbK1baGsEWcyMxM6OGI152gEgqfFsfkSyL1WqlsAXius4h6GiLeXm1lM";
 
 const app = initializeApp(firebaseConfig);
 const db = getDatabase(app);
