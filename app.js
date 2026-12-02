@@ -21,7 +21,7 @@ const firebaseConfig = {
   measurementId: "G-WGP6JH46T5"
 };
 
-const PUBLIC_VAPID_KEY = "BJg2d2AdX9iyxmX-bDilG4vMkg1dYI9NbK1baGsEWcyMxM6OGI152gEgqfFsfkSyL1WqlsAXius4h6GiLeXm1lM";
+const PUBLIC_VAPID_KEY = "BAxj6rc6x1SMqy1dtZbCpuIcFPTlZJ_edZa8f9tocp0_nBDW5qWTXeRh10fncVKGfuLGn64Z729G5n2iCOky5Jk";
 
 const MEMBRI_INFO = {
   tutti: { label: "👥 Tutti", color: "#007AFF" },
